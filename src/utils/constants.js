@@ -1,0 +1,4 @@
+export const logo="https://imgs.search.brave.com/1c54HHqT5x6pw0RJ8tzJbK1m4RbxHJVyBd1BSAHvEhI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS12ZWN0/b3IvbW9kZXJuLWhv/dC1mb29kLXJlc3Rh/dXJhbnQtbG9nby1i/YnEtYmFyYmVjdWUt/Z3JpbGwtbG9nb18x/NDQ1NDMtNTM3Lmpw/Zz9zZW10PWFpc19o/eWJyaWQmdz03NDAm/cT04MA"
+export const CDN_URL="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/";
+export const MENU_API="https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=12.9352403&lng=77.624532&restaurantId=";
+export const swiggy_api="https://www.swiggy.com/dapi/restaurants/list/v5?lat=12.9352403&lng=77.624532&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
